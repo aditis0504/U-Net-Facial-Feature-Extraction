@@ -162,13 +162,16 @@ Download the CelebAMask-HQ dataset separately and configure the dataset paths be
 
 ## Author
 
-Yash Raj
+## Team
+
+This was our college major project.
+
+- Yash Raj ([GitHub](https://github.com/rajyash8))
+- Aditi Sahu ([GitHub](https://github.com/aditis0504))
 
 Final Year - Electronics and Communication Engineering
-
 Nitte Meenakshi Institute of Technology, Bengaluru
 
-GitHub: https://github.com/rajyash8
 
 ## Acknowledgements
 
@@ -178,3 +181,5 @@ GitHub: https://github.com/rajyash8
 - OpenCV
 
 Developed for academic and research purposes.
+
+
