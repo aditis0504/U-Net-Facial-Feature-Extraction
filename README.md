@@ -124,7 +124,7 @@ Inference was benchmarked using an NVIDIA T4 GPU in Google Colab.
 Clone the repository:
 
 ```bash
-git clone https://github.com/rajyash8/U-Net-Facial-Feature-Extraction.git
+git clone https://github.com/aditis0504/U-Net-Facial-Feature-Extraction.git
 
 cd U-Net-Facial-Feature-Extraction
 
