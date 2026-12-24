@@ -105,19 +105,6 @@ The U-Net architecture consists of:
 
 Inference was benchmarked using an NVIDIA T4 GPU in Google Colab.
 
-## Segmentation Results
-
-![Segmentation Results](results/segmentation_output.png)
-
-## Training Performance
-
-### Training and Validation Accuracy
-
-![Accuracy](results/training_accuracy.png)
-
-### Training and Validation Loss
-
-![Loss](results/training_loss.png)
 
 ## Installation
 
